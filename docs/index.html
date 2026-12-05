@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>NOVA Player</title>
-  <meta name="description" content="NOVA Player، پخش‌کننده موسیقی سریع، خصوصی و آفلاین برای ویندوز، مک، لینوکس، اندروید و اندروید TV؛ با چارت ترندهای جهانی، متن هم‌زمان آهنگ با ترجمهٔ فارسی و مینی‌پلیر وینیل. دانلود رایگان آخرین نسخه، مستقیم از GitHub.">
+  <meta name="description" content="NOVA Player، پخش‌کنندهٔ موسیقی و ویدیوی سریع، خصوصی و آفلاین برای ویندوز، مک، لینوکس، اندروید و اندروید TV؛ اتاق ویدیوی حرفه‌ای با زیرنویس فارسی و ASS، چارت ترندهای جهانی، متن هم‌زمان آهنگ با ترجمهٔ فارسی و مینی‌پلیر وینیل. دانلود رایگان نسخهٔ 1.20.1، مستقیم از GitHub.">
   <meta name="theme-color" content="#11130f">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23b9ee50'/%3E%3Cpath d='M26 19l19 13-19 13z' fill='%23273016'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://api.github.com" crossorigin>
@@ -648,6 +648,7 @@ html{overflow-x:clip}
 
 <div class="mobile-nav" id="mobileNav" role="navigation" aria-label="منوی موبایل" data-en-aria="Mobile menu">
   <a href="#features" onclick="closeMobileNav()" data-en="Features">قابلیت‌ها</a>
+  <a href="#video-room" onclick="closeMobileNav()" data-en="Video Room">اتاق ویدیو</a>
   <a href="#whatsnew" onclick="closeMobileNav()" data-en="What&#39;s new">تازه‌ها</a>
   <a href="#download" onclick="closeMobileNav()" data-en="Download">دانلود</a>
   <a href="#faq" onclick="closeMobileNav()" data-en="FAQ">سؤالات</a>
@@ -671,13 +672,13 @@ html{overflow-x:clip}
   <div class="hero-inner">
     <div class="hero-badge fade-up">
       <span class="hero-badge-dot" aria-hidden="true"></span>
-      <span id="nvHeroBadge">نسخه 1.14.1 منتشر شد</span>
+      <span id="nvHeroBadge">نسخه 1.20.1 منتشر شد</span>
     </div>
-    <h1 class="hero-title fade-up d1" id="heroTitle" data-en="Hear your music&lt;br&gt;the &lt;span class=&quot;hero-title-accent&quot;&gt;NOVA&lt;/span&gt; way">
-      موزیک خود را<br>با <span class="hero-title-accent">NOVA</span> تجربه کن
+    <h1 class="hero-title fade-up d1" id="heroTitle" data-en="Your music and movies&lt;br&gt;the &lt;span class=&quot;hero-title-accent&quot;&gt;NOVA&lt;/span&gt; way">
+      موزیک و ویدیو را<br>با <span class="hero-title-accent">NOVA</span> تجربه کن
     </h1>
-    <p class="hero-sub fade-up d2" data-en="A local music player with a beautiful interface, a smart library, live global trending charts, and synced lyrics with Persian translation. On Windows, macOS, Linux, Android and Android TV.">
-      پخش‌کننده موسیقی محلی با رابط کاربری زیبا، کتابخانه هوشمند، چارت ترندهای جهانی و متن هم‌زمان آهنگ با ترجمهٔ فارسی؛ روی ویندوز، مک، لینوکس، اندروید و اندروید TV.
+    <p class="hero-sub fade-up d2" data-en="A local music and video player with a beautiful interface, a smart library, a pro video room with Persian subtitles, live global trending charts, and synced lyrics with Persian translation. On Windows, macOS, Linux, Android and Android TV.">
+      پخش‌کنندهٔ موسیقی و ویدیوی محلی با رابط کاربری زیبا، کتابخانهٔ هوشمند، اتاق ویدیوی حرفه‌ای با زیرنویس فارسی، چارت ترندهای جهانی و متن هم‌زمان آهنگ با ترجمهٔ فارسی؛ روی ویندوز، مک، لینوکس، اندروید و اندروید TV.
     </p>
     <div class="hero-actions fade-up d3">
       <a id="nvHeroDl" href="https://github.com/Mehdi138iimm/NovaPlayer/releases/latest"
@@ -704,7 +705,7 @@ html{overflow-x:clip}
       <a href="#download-tv" class="hero-plat" data-os-go="tv"><svg viewBox="0 0 24 24" aria-hidden="true" class="ic-line"><rect x="2.5" y="4" width="19" height="13" rx="2.6"/><path d="M8 21h8M12 17v4"/><path d="M10.3 8.4v4.2l3.6-2.1z" fill="currentColor" stroke="none"/></svg><span data-en="Android TV">اندروید TV</span></a>
     </div>
     <div class="hero-meta fade-up d4">
-      <span class="hero-meta-item"><span class="hero-meta-val" id="nvHeroVer">v1.13.0</span></span>
+      <span class="hero-meta-item"><span class="hero-meta-val" id="nvHeroVer">v1.20.1</span></span>
       <span class="hero-meta-sep">·</span>
       <span class="hero-meta-item" data-en="5 platforms">۵ پلتفرم</span>
       <span class="hero-meta-sep">·</span>
@@ -720,7 +721,7 @@ html{overflow-x:clip}
       <div class="preview-dot"></div>
       <div class="preview-dot"></div>
       <div class="preview-dot"></div>
-      <span class="preview-title">NOVA PLAYER · v1.13</span>
+      <span class="preview-title">NOVA PLAYER · v1.20</span>
     </div>
     <div class="pv-app">
       <div class="pv-head">
@@ -844,6 +845,97 @@ html{overflow-x:clip}
   </div>
 </div>
 
+<style id="video-hub-style">
+.video-hub{position:relative;padding:34px 24px 58px}
+.vh-shell{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 1.06fr;gap:42px;align-items:center}
+.vh-copy .section-label{color:var(--neon)}
+.vh-kicker{display:inline-flex;align-items:center;gap:8px;padding:6px 11px;border:1px solid color-mix(in oklab,var(--neon) 35%,transparent);border-radius:999px;background:color-mix(in oklab,var(--neon) 8%,transparent);color:var(--neon);font:700 10px/1 var(--mono,monospace);letter-spacing:.14em;margin-bottom:16px}
+.vh-kicker i{width:5px;height:5px;border-radius:50%;background:var(--neon);box-shadow:0 0 8px var(--neon)}
+.vh-title{margin:0 0 14px;font:700 clamp(26px,3.4vw,40px)/1.35 var(--sans,sans-serif);color:var(--text);letter-spacing:-.03em}
+.vh-title span{color:var(--neon)}
+.vh-sub{margin:0 0 22px;font:15px/2 var(--sans,sans-serif);color:var(--muted);max-width:52ch}
+.vh-list{list-style:none;display:grid;gap:13px;margin:0 0 26px;padding:0}
+.vh-list li{display:grid;grid-template-columns:34px 1fr;gap:11px;align-items:start}
+.vh-ico{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;border:1px solid var(--border);background:var(--surface);color:var(--neon)}
+.vh-ico svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.vh-list b{display:block;font:700 13.5px/1.5 var(--sans,sans-serif);color:var(--text);margin-bottom:2px}
+.vh-list span{display:block;font:12.5px/1.8 var(--sans,sans-serif);color:var(--muted)}
+.vh-cta{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.vh-cta .btn-primary{min-width:190px}
+.vh-note{font:11px/1.7 var(--mono,monospace);color:var(--muted);letter-spacing:.02em}
+.vh-visual{position:relative;min-width:0}
+.vh-frame{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#05060a;border:1px solid color-mix(in oklab,var(--neon) 18%,var(--border));box-shadow:0 34px 90px -28px #000,0 0 0 1px #ffffff08 inset,0 0 70px -30px color-mix(in oklab,var(--neon) 45%,transparent)}
+.vh-scene{position:absolute;inset:0;background:
+ radial-gradient(ellipse 60% 85% at 76% 18%,oklch(58% .18 300 / .55),transparent 62%),
+ radial-gradient(ellipse 70% 70% at 16% 82%,oklch(58% .16 195 / .5),transparent 64%),
+ radial-gradient(ellipse 60% 50% at 48% 45%,oklch(30% .04 270 / .55),transparent 70%),
+ linear-gradient(160deg,#0a0c14,#04050a 60%,#081018)}
+.vh-scene::before{content:'';position:absolute;inset:-20%;background:conic-gradient(from 210deg at 50% 45%,transparent 0 25%,oklch(80% .16 195 / .16) 32%,transparent 40%,oklch(84% .15 320 / .13) 55%,transparent 65%,oklch(88% .18 122 / .12) 76%,transparent 86%);filter:blur(12px);transform:rotate(-6deg)}
+.vh-scene::after{content:'';position:absolute;inset:0;background:repeating-linear-gradient(0deg,#ffffff04 0 1px,transparent 1px 3px);mix-blend-mode:overlay;opacity:.5}
+.vh-vignette{position:absolute;inset:0;background:linear-gradient(180deg,#0006,transparent 30%,transparent 55%,#000b)}
+.vh-topline{position:absolute;top:12px;left:13px;right:13px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.vh-topline b{font:700 10px/1 var(--mono,monospace);letter-spacing:.14em;color:#eaf4ffb8}
+.vh-badges{display:flex;gap:5px}
+.vh-badges span{font:8px/1 var(--mono,monospace);letter-spacing:.08em;padding:4px 6px;border-radius:5px;background:#080a0fa8;border:1px solid #ffffff22;color:#e9eef7;backdrop-filter:blur(8px)}
+.vh-badges span.hi{background:var(--neon);color:#0a0b0e;border-color:transparent;font-weight:800}
+.vh-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:#0a0c12a8;border:1px solid #ffffff33;backdrop-filter:blur(16px);box-shadow:0 18px 44px #000a,inset 0 1px 0 #ffffff2b;color:#fff}
+.vh-play svg{width:22px;height:22px;fill:currentColor;margin-left:3px}
+.vh-ring{position:absolute;top:50%;left:50%;width:64px;height:64px;border-radius:50%;transform:translate(-50%,-50%);border:1px solid color-mix(in oklab,var(--neon) 40%,transparent);animation:vhPulse 2.6s ease-out infinite}
+@keyframes vhPulse{0%{transform:translate(-50%,-50%) scale(1);opacity:.8}70%{transform:translate(-50%,-50%) scale(1.65);opacity:0}100%{opacity:0}}
+.vh-subs{position:absolute;left:12%;right:12%;bottom:19%;text-align:center}
+.vh-subs span{display:inline-block;padding:.32em .7em;border-radius:8px;background:#000000a6;color:#fff;font:700 clamp(11px,1.35vw,16px)/1.7 var(--sans,sans-serif);text-shadow:0 1px 6px #000;direction:rtl}
+.vh-subs small{display:block;margin-top:4px;font:8px/1 var(--mono,monospace);letter-spacing:.1em;color:#ffffff8a;direction:ltr}
+.vh-bar{position:absolute;left:10px;right:10px;bottom:9px;height:38px;border-radius:10px;background:#0b0d13cc;border:1px solid #ffffff14;backdrop-filter:blur(14px);display:flex;align-items:center;gap:7px;padding:0 9px}
+.vh-bar .pl{width:20px;height:20px;border-radius:50%;background:var(--neon);color:#0a0b0e;display:grid;place-items:center;flex:none}
+.vh-bar .pl svg{width:9px;height:9px;fill:currentColor;margin-left:1px}
+.vh-bar .seek{position:relative;flex:1;height:3px;border-radius:3px;background:#ffffff1c;overflow:hidden}
+.vh-bar .seek i{position:absolute;inset:0 56% 0 0;background:linear-gradient(90deg,var(--neon),#b9f27a);border-radius:3px}
+.vh-bar .seek u{position:absolute;top:50%;left:44%;width:8px;height:8px;border-radius:50%;background:#fff;transform:translate(-50%,-50%)}
+.vh-bar .t{font:8px/1 var(--mono,monospace);color:#cfd6e2;direction:ltr;letter-spacing:.02em}
+.vh-bar .ic{display:flex;gap:5px;color:#aeb6c6}
+.vh-bar .ic svg{width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:2}
+.vh-chip{position:absolute;display:flex;direction:ltr;align-items:center;gap:6px;padding:7px 11px;border-radius:10px;background:color-mix(in oklab,var(--surface) 88%,transparent);border:1px solid var(--border);box-shadow:0 12px 34px #0008;backdrop-filter:blur(12px);font:700 10px/1 var(--mono,monospace);color:var(--text);white-space:nowrap}
+.vh-chip svg{width:13px;height:13px;fill:none;stroke:var(--neon);stroke-width:2;stroke-linecap:round}
+.vh-chip.c1{top:-16px;right:-14px;transform:rotate(2deg)}
+.vh-chip.c2{bottom:-16px;left:-14px;transform:rotate(-2deg)}
+@media (max-width:960px){.vh-shell{grid-template-columns:1fr;gap:34px}.vh-visual{order:-1;max-width:640px;margin:0 auto;width:100%}.video-hub{padding:22px 18px 44px}}
+@media (max-width:600px){.vh-chip.c1{right:-4px;top:-12px}.vh-chip.c2{left:-4px;bottom:-12px}.vh-title{font-size:26px}.vh-play{width:50px;height:50px}.vh-play svg{width:17px;height:17px}.vh-ring{width:50px;height:50px}.vh-bar{height:32px}.vh-bar .ic,.vh-bar .t{display:none}.vh-subs{bottom:21%}}
+@media (prefers-reduced-motion:reduce){.vh-ring{animation:none;opacity:.35}}
+</style>
+<section class="video-hub section" id="video-room" aria-labelledby="videoHubTitle">
+  <div class="vh-shell">
+    <div class="vh-copy">
+      <div class="section-eyebrow"><div class="section-label-line" aria-hidden="true"></div><span class="section-label" data-en="NEW · VIDEO ROOM">تازه · اتاق ویدیو</span></div>
+      <div class="vh-kicker"><i></i>V1.20.1</div>
+      <h2 class="vh-title reveal" id="videoHubTitle" data-en="Your music app just learned to &lt;span&gt;play movies&lt;/span&gt;">اپ موسیقی‌ات حالا <span>فیلم هم پخش می‌کند</span></h2>
+      <p class="vh-sub reveal d1" data-en="A real cinema room inside NOVA: local library, exact-episode Persian/ASS subtitles, local Smart Skip for intros, a timeline with visual previews and bookmarks, queue and playlists, PotPlayer-style controls, a continue-or-restart card, volume boost up to 300% and real fullscreen. No upload, no account, no extra player.">یک اتاق سینمای واقعی داخل NOVA: کتابخانهٔ محلی، زیرنویس فارسی/ASS دقیقاً برای همان قسمت، Smart Skip محلی برای تیتراژ، Timeline با پیش‌نمایش تصویری و نشانه‌ها، صف و پلی‌لیست، نوار کنترلی مثل PotPlayer، کارت «ادامه یا از اول؟»، Boost صدا تا ۳۰۰٪ و تمام‌صفحهٔ واقعی. بدون آپلود، بدون حساب و بدون نصب پلیر جدا.</p>
+      <ul class="vh-list reveal d2">
+        <li><span class="vh-ico"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="3"/><path d="m10 8.5 6 3.5-6 3.5z"/></svg></span><div><b data-en="A library that remembers">کتابخانه‌ای که یادش می‌ماند</b><span data-en="Add a file or a whole folder. NOVA captures a frame as the cover, reads duration and size, and asks whether to continue or start over the next time.">یک فایل یا کل پوشه را بده. NOVA یک فریم را کاور می‌کند، مدت و حجم را می‌خواند و دفعهٔ بعد می‌پرسد از همان‌جا ادامه بدهی یا از اول شروع کنی.</span></div></li>
+        <li><span class="vh-ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 14h4m2 0h4M7 10h2m2 0h6"/></svg></span><div><b data-en="Persian subtitles, done right">زیرنویس فارسی، درست و کامل</b><span data-en="SRT, VTT, ASS/SSA and MicroDVD; exact episode matching with a visible score, Subs-folder search, per-video delay and font/outline/shadow controls. It never picks S01E02 for S01E03.">SRT، VTT، ASS/SSA و MicroDVD؛ تطبیق دقیق همان قسمت با درصد اطمینان، جستجو در پوشهٔ Subs، تأخیر جدا برای هر ویدیو و تنظیم فونت/حاشیه/سایه. هرگز زیرنویس S01E02 را برای S01E03 برنمی‌دارد.</span></div></li>
+        <li><span class="vh-ico"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M4.9 4.9 7 7M17 17l2.1 2.1M3 12h3M18 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></span><div><b data-en="Pro controls without the clutter">کنترل حرفه‌ای، بدون شلوغی</b><span data-en="PotPlayer-style auto-hide, a timeline with hover previews and time jump, bookmarks, a grouped right-click menu, 0.25×–4× speed, frame-by-frame, A-B loop, volume boost to 300%, a drag-and-drop queue with M3U playlists, picture filters, PiP and real fullscreen.">کنترل خودکار مثل PotPlayer، Timeline با پیش‌نمایش تصویری و پرش زمانی، Bookmark، منوی راست‌کلیک، سرعت ۰٫۲۵× تا ۴×، قاب‌به‌قاب، حلقهٔ A-B، Boost صدا تا ۳۰۰٪، صف با Drag & Drop و پلی‌لیست M3U، فیلتر تصویر، PiP و تمام‌صفحهٔ واقعی.</span></div></li>
+        <li><span class="vh-ico"><svg viewBox="0 0 24 24"><path d="M5 12h9m-4-4 4 4-4 4"/><rect x="16.5" y="5.5" width="3.5" height="13" rx="1"/><path d="M3 6v12"/></svg></span><div><b data-en="Smart Skip, learned locally">Smart Skip، محلی و قابل‌یادگیری</b><span data-en="Mark an opening/ending once with A-B; later episodes of the same series get a confident OPENING/RECAP/ENDING/PREVIEW button with auto-skip and manual correction. No upload, no guesswork claims.">یک بار تیتراژ را با A-B مشخص کن؛ قسمت‌های بعدی همان سری دکمهٔ OPENING/RECAP/ENDING/PREVIEW با درصد اطمینان می‌گیرند، با auto-skip و اصلاح دستی. بدون آپلود و بدون ادعای حدس جادویی.</span></div></li>
+        <li><span class="vh-ico"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 11h10M4 16h13"/><circle cx="18" cy="16" r="2.2"/></svg></span><div><b data-en="Honest formats">فرمت‌ها، بدون ادعای اضافه</b><span data-en="MP4/WebM/MOV play directly with hardware decoding; MKV, AVI and FLV open from the library and hand off to the Windows player when Windows has no codec.">MP4/WebM/MOV مستقیم و با شتاب سخت‌افزاری؛ MKV، AVI و FLV هم در کتابخانه‌اند و اگر ویندوز کدک نداشته باشد، با پلیر خودش باز می‌شوند.</span></div></li>
+      </ul>
+      <div class="vh-cta reveal d3">
+        <a href="#download" class="btn-primary wipe" data-en-aria="Download NOVA 1.20.1"><span class="wipe-base"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span class="nv-btn-lbl">دانلود نسخهٔ 1.20.1</span></span><span class="wipe-over over" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span class="nv-btn-lbl">دانلود نسخهٔ 1.20.1</span></span></a>
+        <span class="vh-note" data-en="Windows · free · open source">ویندوز · رایگان · متن‌باز</span>
+      </div>
+    </div>
+    <div class="vh-visual reveal d2" aria-hidden="true">
+      <div class="vh-frame">
+        <div class="vh-scene"></div><div class="vh-vignette"></div>
+        <div class="vh-topline"><b>NOVA · VIDEO ROOM</b><div class="vh-badges"><span>4K</span><span class="hi">HDR LOOK</span><span>SUB FA</span></div></div>
+        <div class="vh-ring"></div>
+        <div class="vh-play"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></div>
+        <div class="vh-subs"><span>هر جا بروی، NOVA با توست</span><small>EXACT EPISODE · SRT · ASS</small></div>
+        <div class="vh-bar"><span class="pl"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span><span class="seek"><i></i><u></u></span><span class="t">01:24 / 02:10</span><span class="ic"><span style="font:8px var(--mono,monospace);color:var(--vaccent,#c8ff00)">300%</span><svg viewBox="0 0 24 24"><path d="M4 10h3l4-4v12l-4-4H4z"/><path d="M16 9a4 4 0 0 1 0 6"/></svg><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8"/></svg></span></div>
+      </div>
+      <div class="vh-chip c1"><svg viewBox="0 0 24 24"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.4"/></svg>AUTO-HIDE</div>
+      <div class="vh-chip c2"><svg viewBox="0 0 24 24"><path d="M4 10h3l4-4v12l-4-4H4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6a8 8 0 0 1 0 12"/></svg>BOOST 300%</div>
+    </div>
+  </div>
+</section>
+
 <!-- ══ FEATURES ══ -->
 <section class="features section" id="features" aria-labelledby="featuresTitle">
   <div class="section-eyebrow">
@@ -874,8 +966,13 @@ html{overflow-x:clip}
       </div>
     </div>
     <div class="deck reveal d2">
-      <div class="deck-head"><b data-en="Look &amp; feel">ظاهر و تجربه</b><span data-en="3 features · hover the deck">۳ قابلیت · نشانگر را روی دسته ببر</span></div>
+      <div class="deck-head"><b data-en="Look &amp; feel">ظاهر و تجربه</b><span data-en="4 features · hover the deck">۴ قابلیت · نشانگر را روی دسته ببر</span></div>
       <div class="stack">
+      <article class="card">
+      <div class="feature-icon"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 2-.9 2-2 0-.5-.2-1-.6-1.4-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h1.6A4.9 4.9 0 0 0 21 9.4C21 5.8 16.9 3 12 3z"/><circle cx="7.5" cy="10.5" r="1.2"/><circle cx="12" cy="7.5" r="1.2"/><circle cx="16.5" cy="10.5" r="1.2"/></svg></div>
+      <h3 class="feature-title" data-en="Buddy Studio">استودیوی کرکتر</h3>
+      <p class="feature-desc" data-en="Build NOVA's buddy on a live stage: 12 color presets, 5 ears, 5 eyes, 7 accessories, a scarf with your own text and a name. The neon pedestal moves with the song you're playing, and the whole look fits in a short code you can send to a friend.">کرکتر نوا را روی یک صحنهٔ زنده بساز: ۱۲ پریست رنگ، ۵ مدل گوش، ۵ حالت چشم، ۷ اکسسوری، شال با نوشتهٔ دلخواه و اسم. پایهٔ نئونی استودیو با ریتم همان آهنگی که پخش می‌شود تکان می‌خورد و ظاهر کرکترت در یک کد کوتاه به دوستت می‌رسد.</p>
+      </article>
       <article class="card">
       <div class="feature-icon"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
       <h3 class="feature-title" data-en="Equalizer &amp; visualizer">اکولایزر و ویژوالایزر</h3>
@@ -947,6 +1044,81 @@ html{overflow-x:clip}
   <ol class="wn-list" id="nvWhatsNew" aria-live="polite">
     <!-- nova-sync:site -->
     <li class="wn-item reveal d1">
+      <div class="wn-head"><span class="wn-ver">v1.20.1</span><span class="wn-tag" data-en="New">جدید</span></div>
+      <ul class="wn-points">
+        <li data-en="Local Smart Skip for openings, recaps, endings and previews, with per-series learning and manual correction">Smart Skip محلی برای Opening/Recap/Ending/Preview، با یادگیری هر سری و اصلاح دستی</li>
+        <li data-en="A pro timeline: hover thumbnails, time jump, bookmarks, A-B ranges and a grouped right-click menu">Timeline حرفه‌ای: پیش‌نمایش تصویری، پرش زمانی، نشانه‌ها، بازهٔ A-B و منوی راست‌کلیک دسته‌بندی‌شده</li>
+        <li data-en="MicroDVD subtitles, per-video delay, font/outline/shadow and better RTL ASS">زیرنویس MicroDVD، تأخیر جدا برای هر ویدیو، فونت/حاشیه/سایه و ASS راست‌به‌چپ بهتر</li>
+        <li data-en="A real queue with drag &amp; drop, shuffle/repeat, named playlists and M3U in/out">صف واقعی با Drag &amp; Drop، Shuffle/Repeat، پلی‌لیست نام‌دار و ورود/خروج M3U</li>
+        <li data-en="Gamma/sharpen/blur/crop/pan filters, custom presets, PNG/JPEG screenshots and live statistics">فیلتر گاما/Sharpen/Blur/Crop/Pan، Preset شخصی، اسکرین‌شات PNG/JPEG و آمار زنده</li>
+      </ul>
+    </li>
+    <li class="wn-item reveal d1">
+      <div class="wn-head"><span class="wn-ver">v1.20.0</span><span class="wn-tag" data-en="New">جدید</span></div>
+      <ul class="wn-points">
+        <li data-en="A full video room with local library, thumbnails, resume, queue and auto-next">اتاق ویدیوی کامل با کتابخانهٔ محلی، کاور، ادامهٔ پخش، صف و پخش خودکار</li>
+        <li data-en="SRT/VTT/ASS/SSA subtitles with Persian RTL, ASS layout, delay and styling">زیرنویس SRT/VTT/ASS/SSA با فارسی راست‌به‌چپ، ASS، تأخیر و ظاهر قابل تنظیم</li>
+        <li data-en="0.25×–4× speed, A-B loop, frame step, picture filters, HDR Look, PiP, snapshots and fullscreen">سرعت ۰٫۲۵× تا ۴×، حلقهٔ A-B، قاب‌به‌قاب، فیلتر تصویر، HDR Look، PiP، اسکرین‌شات و تمام‌صفحه</li>
+        <li data-en="Video files open in the room on double-click and MKV/AVI fall back to the Windows player">فایل‌های ویدیو با دوبار کلیک در اتاق ویدیو باز می‌شوند و MKV/AVI با پلیر ویندوز قابل پخش‌اند</li>
+      </ul>
+    </li>
+    <li class="wn-item reveal d1">
+      <div class="wn-head"><span class="wn-ver">v1.19.1</span><span class="wn-tag" data-en="Fix">رفع</span></div>
+      <ul class="wn-points">
+        <li data-en="The browser right-click menu and refresh/print/zoom/save shortcuts are fully disabled">کلیک راست و میان‌برهای مرورگر (رفرش، پرینت، زوم، ذخیره) در برنامه کاملاً غیرفعال شدند</li>
+        <li data-en="Dropping a file on the window no longer navigates away">رها کردن فایل روی پنجره دیگر صفحه را جابه‌جا نمی‌کند</li>
+        <li data-en="Search, cover repair, startup, networking and file reads are faster and smoother">جستجو، ترمیم کاورها، استارتاپ، شبکه و خواندن فایل‌ها بهینه‌تر و روان‌تر شدند</li>
+        <li data-en="Liquid Glass animations pause while playback is stopped or the app sits in the tray">انیمیشن‌های Liquid Glass هنگام توقف پخش و در Tray متوقف می‌شوند</li>
+      </ul>
+    </li>
+    <li class="wn-item reveal d1">
+      <div class="wn-head"><span class="wn-ver">v1.19.0</span><span class="wn-tag" data-en="New">جدید</span></div>
+      <ul class="wn-points">
+        <li data-en="Liquid Glass: the whole window becomes frosted glass with lit edges and reflections that follow the pointer">Liquid Glass: کل پنجره با شیشهٔ مایع، بلور عمیق، لبهٔ نور و بازتاب زندهٔ زیر نشانگر</li>
+        <li data-en="A living green/ice/amber backdrop that glows through every panel">پس‌زمینهٔ زندهٔ سبز/یخی/کهربایی که از پشت پنل‌ها دیده می‌شود</li>
+        <li data-en="The bottom bar became a floating glass capsule and the play button a glossy dome">نوار پخش پایین به کپسول شیشه‌ای شناور و دکمهٔ پخش براق تبدیل شد</li>
+        <li data-en="On/off in Settings → Appearance, in both themes, with full respect for “Reduce motion”">روشن/خاموش از تنظیمات ← ظاهر، در هر دو تم، با احترام کامل به «کاهش حرکت»</li>
+      </ul>
+    </li>
+    <!-- /nova-sync:site -->
+    <li class="wn-item reveal d1">
+      <div class="wn-head"><span class="wn-ver">v1.18.0</span><span class="wn-tag" data-en="New">جدید</span></div>
+      <ul class="wn-points">
+        <li data-en="Buddy Studio: build NOVA's character on a live stage with 12 color presets, 5 ears, 5 eyes, 7 accessories, scarf and a name">استودیوی کرکتر: کرکتر نوا را روی یک صحنهٔ زنده با ۱۲ پریست رنگ، ۵ مدل گوش، ۵ حالت چشم، ۷ اکسسوری، شال و اسم بساز</li>
+        <li data-en="The studio's neon pedestal moves with the playing song and goes still under “Reduce motion”">پایهٔ نئونی استودیو با ریتم آهنگِ در حال پخش تکان می‌خورد و با «کاهش حرکت» ساکن می‌شود</li>
+        <li data-en="Buddy code: hand your buddy's look to a friend in a short code, or apply theirs">کد کرکتر: ظاهر کرکترت را با یک کد کوتاه به دوستت بده یا کد او را بردار</li>
+        <li data-en="Colors from the current cover, a random buddy button and Ctrl+Z undo">رنگ از کاور آهنگ فعلی، کرکتر تصادفی و بازگشت آخرین تغییر با Ctrl+Z</li>
+      </ul>
+    </li>
+    <li class="wn-item reveal d1">
+      <div class="wn-head"><span class="wn-ver">v1.17.0</span><span class="wn-tag" data-en="New">جدید</span></div>
+      <ul class="wn-points">
+        <li data-en="The Tray panel matches the app, its settings are linked to the app's, and Library/Favorites open inside it">پنل Tray هم‌رنگ برنامه است، تنظیماتش به تنظیمات برنامه وصل است و داخل خودش کتابخانه و علاقه‌مندی‌ها را باز می‌کند</li>
+        <li data-en="Smart playlists use real library data and playback stats, and understand dates correctly">پلی‌لیست هوشمند از دادهٔ واقعی کتابخانه و آمار پخش ساخته می‌شود و تاریخ‌ها را درست می‌فهمد</li>
+        <li data-en="The playback bar supports direct drag and stable seeking">نوار پخش drag مستقیم و seek پایدار دارد</li>
+        <li data-en="Local UI sounds with independent volume">صدای محلی رابط با ولوم مستقل</li>
+        <li data-en="The disc, equalizer and Settings buttons are stable, and online search checks redirects too">دیسک، اکولایزر و چند دکمهٔ تنظیمات پایدار شدند و جستجوی آنلاین ریدایرکت‌ها را هم بررسی می‌کند</li>
+      </ul>
+    </li>
+    <li class="wn-item reveal d2">
+      <div class="wn-head"><span class="wn-ver">v1.16.0</span><span class="wn-tag" data-en="New">جدید</span></div>
+      <ul class="wn-points">
+        <li data-en="A brand-new tray Quick Panel: left-click opens it above the icon, live with cover, timeline and volume">پنل سریع Tray از نو: با کلیک چپ بالای آیکون باز می‌شود، زنده با کاور، نوار زمان و صدا</li>
+        <li data-en="Settings animations are back, and better">انیمیشن‌های تنظیمات برگشتند و بهتر شدند</li>
+        <li data-en="Search inside settings (Ctrl+F) and Ctrl+, to open settings">جستجو در تنظیمات (Ctrl+F) و Ctrl+, برای باز کردن تنظیمات</li>
+        <li data-en="New motion: ripples, play sparks, favorite hearts, a track-change shockwave and a circular theme reveal">انیمیشن‌های تازه: ripple، جرقهٔ پخش، قلب‌های علاقه‌مندی، موج تعویض آهنگ و تعویض تم دایره‌ای</li>
+      </ul>
+    </li>
+    <li class="wn-item reveal d2">
+      <div class="wn-head"><span class="wn-ver">v1.15.0</span><span class="wn-tag" data-en="New">جدید</span></div>
+      <ul class="wn-points">
+        <li data-en="Share the song file itself: hold a song or right-click it">ارسال خود فایل آهنگ: روی آهنگ نگه دار یا راست‌کلیک کن</li>
+        <li data-en="A ⋮ button at the top of the player to share the playing song">دکمهٔ ⋮ بالای پلیر برای ارسال آهنگی که در حال پخش است</li>
+        <li data-en="The native Windows Share sheet: Telegram, WhatsApp, Mail, Nearby Share">پنجرهٔ Share خود ویندوز: تلگرام، واتساپ، ایمیل، Nearby Share</li>
+        <li data-en="Copy the song file to paste into any chat (Ctrl+V fixed), and Show in folder">کپی خود فایل آهنگ برای Paste در هر چت (رفع باگ Ctrl+V)، و نمایش در پوشه</li>
+      </ul>
+    </li>
+    <li class="wn-item reveal d1">
       <div class="wn-head"><span class="wn-ver">v1.13.0</span><span class="wn-tag" data-en="New">جدید</span></div>
       <ul class="wn-points">
         <li data-en="Full-screen lyrics and a two-column cinema layout">تمام‌صفحهٔ متن آهنگ و چیدمان دوستونهٔ سینمایی</li>
@@ -959,7 +1131,6 @@ html{overflow-x:clip}
         <li data-en="Fixed stretched playlist cards and a few hidden bugs">رفع کش آمدن کارت پلی‌لیست‌ها و چند مشکل پنهان</li>
       </ul>
     </li>
-    <!-- /nova-sync:site -->
     <li class="wn-item reveal d1">
       <div class="wn-head"><span class="wn-ver">v1.12.0</span><span class="wn-tag" data-en="New">جدید</span></div>
       <ul class="wn-points">
@@ -1052,14 +1223,14 @@ html{overflow-x:clip}
       <div class="dl-title">NOVA Player <span class="nv-title-os" id="nvTitleOs">برای ویندوز</span></div>
       <div class="dl-sub" id="nvSub">ویندوز ۱۰ و ۱۱ · ۶۴ بیتی</div>
       <div class="dl-chips">
-        <span class="dl-chip hi" id="nvChipVer">v1.14.1</span>
+        <span class="dl-chip hi" id="nvChipVer">v1.20.1</span>
         <span class="dl-chip" id="nvChipOs">Windows x64</span>
         <span class="dl-chip" id="nvChipSize" hidden></span>
         <span class="dl-chip nv-date" id="nvChipDate" hidden></span>
         <span class="dl-chip" data-en="Free">رایگان</span>
       </div>
       <div class="nv-variants" id="nvVariants" hidden></div>
-      <code class="dl-filename" id="nvFile">NOVA.Player_1.14.1_x64-setup.exe</code>
+      <code class="dl-filename" id="nvFile">NOVA Player_1.20.1_x64-setup.exe</code>
       <a id="nvDlBtn" href="https://github.com/Mehdi138iimm/NovaPlayer/releases/latest"
          class="btn-download wipe"
          aria-label="دانلود NOVA Player">
