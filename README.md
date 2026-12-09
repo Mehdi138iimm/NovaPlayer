@@ -1,321 +1,178 @@
 <div align="center">
 
-<img src="nova-banner.svg" width="100%" alt="NOVA Player — fast, private, offline music for Windows">
+# NOVA Player
 
-<br>
+### Your music. Your videos. Your own experience.
 
-<a href="https://github.com/Mehdi138iimm/NovaPlayer/releases/latest"><img src="https://img.shields.io/badge/DOWNLOAD_FOR_WINDOWS-c8ff00?style=for-the-badge&logo=windows&logoColor=09090f" height="46" alt="Download for Windows"></a>
-&nbsp;
-<a href="https://mehdi138iimm.github.io/NovaPlayer/novaplayerweb.html"><img src="https://img.shields.io/badge/TRY_IT_IN_BROWSER-09090f?style=for-the-badge&logo=googlechrome&logoColor=00d4ff" height="46" alt="Try in browser"></a>
+**A modern desktop media player with a cinematic music room, a powerful video room, and a personal anime workflow.**
 
-<br><br>
+[![Latest Release](https://img.shields.io/github/v/release/Mehdi138iimm/NovaPlayer?style=for-the-badge&color=c8ff00&label=LATEST%20RELEASE)](https://github.com/Mehdi138iimm/NovaPlayer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Mehdi138iimm/NovaPlayer/total?style=for-the-badge&color=00c2a8&label=DOWNLOADS)](https://github.com/Mehdi138iimm/NovaPlayer/releases)
+[![Platform](https://img.shields.io/badge/PLATFORM-WINDOWS-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Mehdi138iimm/NovaPlayer)
+[![Version](https://img.shields.io/badge/SOURCE%20VERSION-1.20.3-c8ff00?style=for-the-badge)](https://github.com/Mehdi138iimm/NovaPlayer)
 
-<img src="https://img.shields.io/github/v/release/Mehdi138iimm/NovaPlayer?style=flat-square&labelColor=09090f&color=c8ff00&label=RELEASE" alt="Release">
-<img src="https://img.shields.io/github/downloads/Mehdi138iimm/NovaPlayer/total?style=flat-square&labelColor=09090f&color=00d4ff&label=DOWNLOADS" alt="Downloads">
-<img src="https://img.shields.io/github/stars/Mehdi138iimm/NovaPlayer?style=flat-square&labelColor=09090f&color=ff6130&label=STARS" alt="Stars">
-<img src="https://img.shields.io/github/last-commit/Mehdi138iimm/NovaPlayer?style=flat-square&labelColor=09090f&color=f0f0f5&label=UPDATED" alt="Last commit">
-<img src="https://img.shields.io/badge/PLATFORM-WINDOWS_10%2F11-0078D6?style=flat-square&labelColor=09090f" alt="Windows">
-
-<br><br>
-
-**[امکانات](#-امکانات)** &nbsp;·&nbsp; **[تازه‌ها](#-تازهها)** &nbsp;·&nbsp; **[نصب](#-نصب)** &nbsp;·&nbsp; **[میان‌برها](#️-میانبرها)** &nbsp;·&nbsp; **[حریم خصوصی](#-حریم-خصوصی)** &nbsp;·&nbsp; **[سؤالات](#-سؤالات-رایج)** &nbsp;·&nbsp; **[مشارکت](#-مشارکت)**
+[فارسی](README_FA.md) · [Download](https://github.com/Mehdi138iimm/NovaPlayer/releases/latest) · [Website](https://mehdi138iimm.github.io/NovaPlayer/) · [Telegram](https://t.me/NovaPlayerApp)
 
 </div>
 
-<img src="nova-divider.svg" width="100%">
+---
 
-<div dir="rtl">
+## Overview
 
-<h2 align="center">موسیقی تو. کتابخانهٔ تو. تجربهٔ تو.</h2>
+NOVA Player brings your local music and video library into one carefully designed desktop experience. Switch between a cinematic music player and a feature-rich video room, keep your playlists and playback progress organized, and enjoy dedicated tools for subtitles, smart timelines, and anime series.
 
-<p align="center">
-<b>NOVA</b> یه موزیک‌پلیر مدرن برای ویندوزه که فایل‌های خودت رو با ظاهری سینمایی پخش می‌کنه.<br>
-بدون اینترنت، بدون تبلیغ، بدون حساب کاربری. آهنگ‌هات فقط مال خودتن.
-</p>
+NOVA is built with **Tauri 2 and Rust**, with a lightweight web-based interface. Your media library is designed around local files; selected online features—such as lyrics lookup, translation, Trending previews, and update checks—connect to their respective services when you use them.
 
-</div>
-
-<br>
-
-<div align="center">
-
-| ⚡ سبک و سریع | 🔒 کاملاً آفلاین | 🎨 طراحی سینمایی | 💚 متن‌باز و رایگان |
-|:---:|:---:|:---:|:---:|
-| ساخته‌شده با Tauri و Rust | هیچ داده‌ای از سیستمت خارج نمی‌شه | Glassmorphism، نئون و موشن نرم | برای همیشه، بدون قید و شرط |
-
-</div>
-
-<img src="nova-divider.svg" width="100%">
-
-<div dir="rtl">
-
-## ✨ امکانات
-
-</div>
-
-<img src="nova-features.svg" width="100%" alt="NOVA features">
-
-<div dir="rtl">
-
-<details open>
-<summary><b>🎧 پخش و کتابخانه</b></summary>
-<br>
-
-- **آپلود فایل، پوشه یا Drag & Drop:** کل آرشیو موسیقی‌ات رو یه‌جا اضافه کن
-- **نمایش خودکار کاور** از تگ ID3v2 فایل‌های MP3
-- **جستجوی لحظه‌ای** بین نام آهنگ‌ها و پوشه‌ها
-- **مرتب‌سازی** بر اساس نام، جدیدترین، حجم یا ترتیب دستی با کشیدن (⠿)
-- **پخش تصادفی** و سه حالت تکرار: یک آهنگ، کل لیست، خاموش
-
-</details>
-
-<details>
-<summary><b>🔥 TRENDING: چارت داغ جهانی</b> &nbsp;<sub>جدید</sub></summary>
-<br>
-
-- **۲۵ آهنگ داغ جهان** از فید رسمی آیتونز خودشون به برنامه اضافه می‌شن و هر چند ساعت به‌روز می‌شن
-- **پیش‌نمایش ۳۰ ثانیه‌ای** با یک کلیک؛ ته هر آهنگ، بعدی خودکار پخش می‌شه (مثل رادیو)
-- قبل/بعد، سیک، صدا، ویژوالایزر و مینی‌پلیر روی پیش‌نمایش‌ها هم کار می‌کنن
-- **آخرین چارت ذخیره می‌شه** و آفلاین هم دیده می‌شه؛ دکمهٔ ↻ برای به‌روزرسانی دستی
-- برای شنیدن کامل، فایل خود آهنگ رو به کتابخونه اضافه کن
-
-</details>
-
-<details>
-<summary><b>🎬 تجربهٔ سینمایی</b></summary>
-<br>
-
-- **حالت سینمایی:** دیسک بزرگ چرخان با نور کاور، کتابخانه کنار می‌ره
-- **حلقهٔ صدا** که به فرکانس‌های واقعی آهنگ واکنش نشون می‌ده
-- **ویژوالایزر زنده** با Web Audio API
-- **انیمیشن‌های نرم** با شتاب طبیعی موقع شروع و توقف
-
-</details>
-
-<details>
-<summary><b>🎤 متن هم‌زمان (LRC)</b></summary>
-<br>
-
-- برای هر آهنگ فایل `.lrc` خودت رو اضافه کن
-- متن خط‌به‌خط همراه آهنگ جلو می‌ره؛ روی هر خط بزنی، آهنگ می‌ره همون‌جا
-- تنظیم دقیق زمان‌بندی با `−0.5s` و `+0.5s`
-- خط فعلی متن توی مینی‌پلیر وینیل هم نمایش داده می‌شه
-- دریافت خودکار از اینترنت نداره؛ همه‌چیز محلیه
-
-</details>
-
-<details>
-<summary><b>🪟 مینی‌پلیر، پلی‌لیست و شخصی‌سازی</b></summary>
-<br>
-
-- **مینی‌پلیر وینیل** روی بقیهٔ برنامه‌ها (همیشه در بالا): دیسک چرخان با کاور آهنگ، شافل و تکرار با نمایش وضعیت، سیک، صدا و خط فعلی متن آهنگ
-- **پلی‌لیست‌های نامحدود** با تغییر نام، حذف و افزودن گروهی
-- **علاقه‌مندی‌ها** ♥ برای دسترسی سریع
-- **قفسهٔ کاورها:** آهنگ‌های هم‌آلبوم کنار هم، مثل ورق زدن صفحهٔ وینیل
-- **تم تیره و روشن** و **حالت کاهش حرکت** برای دسترس‌پذیری
-- **میان‌برهای قابل‌تغییر** از تنظیمات، به‌علاوهٔ کلیدهای مدیای کیبورد و کنترل پخش ویندوز
-- **خبر نسخهٔ جدید داخل برنامه:** هر نسخهٔ پایدار یا بتا که منتشر بشه، با دکمهٔ دانلود مستقیم خبرت می‌کنه
-- **راهنمای کامل داخل برنامه:** شروع در ۳ قدم، جدول میان‌برها و حل مشکلات رایج
-- **ذخیرهٔ دائمی:** بعد از بستن و باز کردن، همه‌چیز سر جاشه
-
-</details>
-
-<br>
-
-**فرمت‌های پشتیبانی‌شده**
-
-</div>
-
-<div align="center">
-
-![MP3](https://img.shields.io/badge/MP3-1a1a2e?style=for-the-badge)
-![FLAC](https://img.shields.io/badge/FLAC-1a1a2e?style=for-the-badge)
-![WAV](https://img.shields.io/badge/WAV-1a1a2e?style=for-the-badge)
-![M4A](https://img.shields.io/badge/M4A-1a1a2e?style=for-the-badge)
-![OGG](https://img.shields.io/badge/OGG-1a1a2e?style=for-the-badge)
-![OPUS](https://img.shields.io/badge/OPUS-1a1a2e?style=for-the-badge)
-![MP4](https://img.shields.io/badge/MP4-1a1a2e?style=for-the-badge)
-
-</div>
-
-<img src="nova-divider.svg" width="100%">
-
-<div dir="rtl">
-
-## 🆕 تازه‌ها
-
-| نسخه | تغییرات |
-|:---:|:---|
-| **v1.7.1** | پیش‌نمایش‌های TRENDING دیگه بی‌صدا پخش نمی‌شن · لیست ترندها داخل کارت خودش اسکرول می‌شه و صفحه رو کش نمی‌ده · پیش‌نمایش بعدی از قبل آماده می‌شه |
-| **v1.7.0** | تب 🔥 TRENDING · مینی‌پلیر وینیل از نو طراحی شد · راهنمای کاملاً جدید · میان‌برها دیگه موقع تایپ اجرا نمی‌شن |
-| **v1.6.0** | خبر نسخهٔ جدید (پایدار و بتا) داخل برنامه · کلیدهای مدیای کیبورد و کنترل پخش ویندوز درست شدن · نمایش نسخهٔ واقعی در «درباره» |
-
-یادداشت کامل هر نسخه توی **[Releases](https://github.com/Mehdi138iimm/NovaPlayer/releases)** هست.
-
-<img src="nova-divider.svg" width="100%">
-
-## 📥 نصب
+## Screenshots
 
 <table>
-<tr>
-<td width="50%" valign="top">
-
-### 🪟 نسخهٔ ویندوز &nbsp;<sub>پیشنهادی</sub>
-
-1. برو به **[آخرین ریلیز](https://github.com/Mehdi138iimm/NovaPlayer/releases/latest)**
-2. فایل نصبی (`-setup.exe`) رو دانلود کن
-3. اجراش کن و آهنگ‌هات رو بکش توی برنامه
-
-از نسخهٔ 1.6.0 به بعد، خبر نسخه‌های جدید خودکار داخل برنامه میاد.
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 نسخهٔ وب &nbsp;<sub>بدون نصب</sub>
-
-1. **[NOVA Web](https://github.com/Mehdi138iimm/NovaPlayer/releases/download/v1.7.1/novaplayerweb.html)** رو باز کن
-2. بهترین تجربه روی Chrome یا Edge دسکتاپ
-3. فایل‌ها داخل مرورگر خودت ذخیره می‌شن
-
-کل نسخهٔ وب فقط یه فایله (`novaplayerweb.html`)؛ می‌تونی دانلودش کنی و آفلاین هم بازش کنی. مینی‌پلیر وینیل هم به‌صورت پنجرهٔ شناور کار می‌کنه.
-
-</td>
-</tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/01-home.png" alt="NOVA Player main music library" />
+      <p align="center"><b>Music Room</b><br/>A focused listening space and your music library.</p>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/02-playlists.png" alt="NOVA Player playlists screen" />
+      <p align="center"><b>Playlists</b><br/>Keep your listening organized.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/03-settings.png" alt="NOVA Player settings" />
+      <p align="center"><b>Personalization</b><br/>Tune the app's preferences and experience.</p>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/04-video-player.png" alt="NOVA Player video room" />
+      <p align="center"><b>Video Room</b><br/>A dedicated space for your local video library.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/05-character-studio.png" alt="NOVA Player Character Studio" />
+      <p align="center"><b>Character Studio</b><br/>Customize NOVA's character and its appearance.</p>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/06-mini-player.png" alt="NOVA Player mini player" />
+      <p align="center"><b>Mini Player</b><br/>A compact playback window for your desktop.</p>
+    </td>
+  </tr>
 </table>
 
-> [!TIP]
-> اگه ویندوز پیام **SmartScreen** نشون داد، روی **More info** و بعد **Run anyway** بزن. این برای برنامه‌های متن‌بازِ بدون امضای دیجیتال طبیعیه.
+> Screenshots show the app interface. Your own library, playlists, and playback state will appear after you add your media.
 
-<img src="nova-divider.svg" width="100%">
+## Features
 
-## ⌨️ میان‌برها
+### Music Room
 
-</div>
+- Local music library with file and folder import, plus drag and drop.
+- Album artwork read from supported embedded metadata.
+- Search, sorting, shuffle, and repeat modes.
+- Playlists and Favorites.
+- Cinematic listening mode with animated vinyl artwork.
+- Audio visualizer and reactive sound ring.
+- **10-band equalizer** with 21 built-in presets and custom presets.
+- LRC synchronized lyrics, manual timing adjustment, online lyrics lookup, and Persian translation modes.
+- Desktop mini-player with playback controls and current lyric line.
+- Windows media keys and system media controls.
+- Light and dark themes, language selection, and configurable shortcuts.
+
+### Video Room
+
+- A separate local video library with playback queue, autoplay, and resume position.
+- Subtitle support for **SRT, VTT, ASS, and SSA**, including subtitle styling and timing controls.
+- Subtitle matching for episode files, with a manual rescan option.
+- Playback speed from **0.25× to 4×**.
+- A–B loop, frame stepping, aspect modes, rotation, mirroring, Picture-in-Picture, and fullscreen.
+- Video image controls, including brightness, contrast, saturation, hue, and presets.
+- Volume boost up to **300%**.
+- Screenshots saved to your `Pictures/NOVA Snapshots` folder.
+- Timeline layers for chapters, bookmarks, scene markers, and Smart Skip segments.
+
+**Video formats:** MP4, M4V, MOV, WebM, and OGV are supported directly in the video room. MKV, AVI, FLV, WMV, and TS can appear in the library and can be opened with the Windows video player.
+
+### NOVA Anime Mode & Smart Skip
+
+- Groups episodes using common season/episode filename patterns.
+- Tracks watched and unwatched episodes and remembers where you left off.
+- Supports next/previous episode navigation and keeps OVA/Special entries separate.
+- Per-series subtitle preferences and Smart Skip switches.
+- Smart segments can use embedded chapter titles, ranges you mark yourself, and visual similarity between episodes of the same series.
+- Suggested segments show a confidence level and can be reviewed or corrected.
+
+**A transparent note about Smart Skip:** NOVA does not claim to understand a show's story or identify openings through audio fingerprinting or OCR. Smart Skip uses available chapter information, your A/B-marked segments, and supported local cross-episode visual matching. You stay in control of what gets skipped.
+
+### Trending & Discovery
+
+- A Trending chart powered by the iTunes feed, with 30-second previews.
+- Cached chart data can remain visible offline after it has been fetched.
+- Music search and lyrics services require an internet connection when used.
+
+### Desktop Experience
+
+- Native tray integration and a dedicated mini-player window.
+- Interactive first-run NOVA Tour.
+- In-app release update checks, which can be disabled in Settings.
+- Reduced background animation and resource-saving behavior when minimized or sent to the tray.
+
+## Installation
+
+1. Open the [latest GitHub Releases](https://github.com/Mehdi138iimm/NovaPlayer/releases/latest).
+2. Download the Windows installer (`.exe` / `-setup.exe`) attached to the release.
+3. Run the installer and follow the setup steps.
+4. Launch NOVA Player and import your music or video folders.
+
+If Windows SmartScreen displays a warning, review the publisher and download source before choosing whether to continue.
+
+## Keyboard Shortcuts
+
+NOVA includes configurable shortcuts. The exact actions can be reviewed and changed in the app's Settings. Video-room shortcuts are designed to work independently of the active keyboard language.
+
+## Privacy & Network Use
+
+NOVA is designed around your local media library. Your music and video files are not uploaded as part of normal playback.
+
+Some optional features do use network connections:
+- Trending charts and preview clips use the iTunes feed.
+- Lyrics lookup and translation contact their respective online providers.
+- Update checks retrieve release information from GitHub.
+
+You can disable automatic update checks in Settings. Network-dependent features will not work while offline, although locally available media and cached data remain usable.
+
+## Technology
+
+- **Tauri 2**
+- **Rust**
+- **HTML, CSS, and JavaScript**
+- **Web Audio API**
+- **SQLite / local application storage**, where used by the desktop app
+
+## Project & Version
+
+The source package used to prepare this README is **NOVA Player v1.20.3**. The v1.20.3 maintenance update includes fixes for Persian-layout keyboard shortcuts, slider focus, visible-subtitle screenshots, long-video scene analysis, rotation, and relinking video files without duplicates.
+
+For the exact published installer version, check the [Releases page](https://github.com/Mehdi138iimm/NovaPlayer/releases).
+
+## License
+
+NOVA Player is distributed under a **custom, proprietary license**, not an OSI-approved open-source license. Personal, non-commercial use of an unmodified copy is permitted. Redistribution, resale, modification, reverse engineering, and commercial use require prior written permission.
+
+See [`LICENSE`](LICENSE) and [`LICENSE_FA.md`](LICENSE_FA.md) in the source repository for the full terms.
+
+For licensing or commercial permission: **sirmryellow138@gmail.com**
+
+## Feedback & Contact
+
+- **Bug reports and feature requests:** [GitHub Issues](https://github.com/Mehdi138iimm/NovaPlayer/issues)
+- **Releases:** [GitHub Releases](https://github.com/Mehdi138iimm/NovaPlayer/releases)
+- **Website:** [mehdi138iimm.github.io/NovaPlayer](https://mehdi138iimm.github.io/NovaPlayer/)
+- **Telegram:** [@NovaPlayerApp](https://t.me/NovaPlayerApp)
+
+---
 
 <div align="center">
 
-| کلید | عملکرد | | کلید | عملکرد |
-|:---:|:---|:---:|:---:|:---|
-| <kbd>Space</kbd> | پخش / مکث | | <kbd>C</kbd> | حالت سینمایی |
-| <kbd>←</kbd> <kbd>→</kbd> | آهنگ قبلی / بعدی | | <kbd>L</kbd> | متن آهنگ |
-| <kbd>↑</kbd> <kbd>↓</kbd> | کم و زیاد کردن صدا | | <kbd>D</kbd> | مینی‌پلیر وینیل |
-| <kbd>T</kbd> | تم روز / شب | | <kbd>F</kbd> | افزودن به علاقه‌مندی‌ها |
-| <kbd>Esc</kbd> | خروج از سینما، بستن پنجره‌ها، پاک‌کردن جستجو | | | |
+**Made with 💚 by Mehdi Jafari**
 
-<sub>همهٔ میان‌برها از تنظیمات قابل تغییرن و موقع تایپ توی جستجو یا کادرها خودشون غیرفعال می‌شن.</sub>
-
-</div>
-
-<img src="nova-divider.svg" width="100%">
-
-<div dir="rtl">
-
-## 🔒 حریم خصوصی
-
-NOVA **هیچ** داده‌ای جمع نمی‌کنه. نه آنالیتیکس، نه ردیابی، نه سرور. آهنگ‌ها، پلی‌لیست‌ها و متن‌ها فقط روی سیستم خودت ذخیره می‌شن و برنامه برای کار کردن به اینترنت نیاز نداره.
-
-تنها جاهایی که برنامه به اینترنت وصل می‌شه: گرفتن چارت و پیش‌نمایش‌های **TRENDING** از آیتونز، و **بررسی نسخهٔ جدید** از GitHub. هیچ‌کدوم اطلاعات شخصی یا فایل‌هات رو جایی نمی‌فرستن و بررسی نسخه رو هم می‌تونی از تنظیمات خاموش کنی.
-
-## 🛠️ ساخته‌شده با
-
-</div>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=tauri,rust,js,html,css&theme=dark" alt="Tech stack">
-
-<sub><b>Tauri 2</b> · <b>Rust</b> · <b>Web Audio API</b> · <b>ID3v2</b> · <b>IndexedDB</b></sub>
-
-</div>
-
-<img src="nova-divider.svg" width="100%">
-
-<div dir="rtl">
-
-## ❓ سؤالات رایج
-
-<details>
-<summary><b>آیا NOVA رایگانه؟</b></summary>
-<br>
-بله، کاملاً رایگان و متن‌بازه. بدون تبلیغ، بدون نسخهٔ پولی.
-</details>
-
-<details>
-<summary><b>آهنگ‌هام کجا ذخیره می‌شن؟</b></summary>
-<br>
-فقط روی سیستم خودت. هیچ فایلی آپلود یا به جایی ارسال نمی‌شه.
-</details>
-
-<details>
-<summary><b>متن آهنگ رو از کجا بیارم؟</b></summary>
-<br>
-NOVA از فایل‌های <code>.lrc</code> استفاده می‌کنه. آهنگ رو انتخاب کن، <kbd>L</kbd> رو بزن و «افزودن LRC» رو انتخاب کن.
-</details>
-
-<details>
-<summary><b>کاور آهنگم نمایش داده نمی‌شه، چرا؟</b></summary>
-<br>
-کاور از داخل تگ ID3v2 فایل خونده می‌شه. اگه فایل کاور جاسازی‌شده نداشته باشه، آیکون پیش‌فرض نمایش داده می‌شه.
-</details>
-
-<details>
-<summary><b>چرا آهنگ‌های TRENDING فقط ۳۰ ثانیه‌ان؟</b></summary>
-<br>
-اون‌ها پیش‌نمایش رسمی آیتونز هستن. برای شنیدن کامل، فایل خود آهنگ رو به کتابخونه اضافه کن. اگه چارت نیومد، اینترنتت رو چک کن و دکمهٔ ↻ رو بزن؛ آخرین چارت ذخیره‌شده آفلاین هم نمایش داده می‌شه.
-</details>
-
-<details>
-<summary><b>از کجا بفهمم نسخهٔ جدید اومده؟</b></summary>
-<br>
-از نسخهٔ 1.6.0 به بعد، برنامه خودش Releases گیت‌هاب رو می‌خونه و با یه دکمهٔ سبز بالای صفحه خبر می‌ده (بتاها هم). از تنظیمات هم می‌تونی دستی بررسی کنی.
-</details>
-
-<img src="nova-divider.svg" width="100%">
-
-## 🤝 مشارکت
-
-از هر نوع کمکی استقبال می‌کنیم:
-
-- 🐛 **[گزارش باگ](https://github.com/Mehdi138iimm/NovaPlayer/issues/new)** با توضیح مراحل و اسکرین‌شات
-- 💡 **[پیشنهاد ایده](https://github.com/Mehdi138iimm/NovaPlayer/issues/new)** برای امکانات جدید
-- 🔧 **Pull Request:** ریپو رو Fork کن، روی یه برنچ جدا تغییر بده و PR بفرست
-
-</div>
-
-<div align="center">
-
-<br>
-
-### ⭐ اگه NOVA رو دوست داشتی، با یه ستاره حمایتش کن
-
-<a href="https://star-history.com/#Mehdi138iimm/NovaPlayer&Date">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Mehdi138iimm/NovaPlayer&type=Date&theme=dark">
-<img src="https://api.star-history.com/svg?repos=Mehdi138iimm/NovaPlayer&type=Date" width="80%" alt="Star history">
-</picture>
-</a>
-
-<img src="nova-divider.svg" width="100%">
-
-## 👥 سازنده‌ها
-
-<table>
-<tr>
-<td align="center" width="200">
-<a href="https://github.com/Mehdi138iimm"><img src="https://github.com/Mehdi138iimm.png" width="96"><br><br><b>Mehdi Jafari</b></a><br><sub>مهدی جعفری</sub>
-</td>
-<td align="center" width="200">
-<a href="https://github.com/kasragfxdx"><img src="https://github.com/kasragfxdx.png" width="96"><br><br><b>Kasra Ghelichi</b></a><br><sub>کسری قلیچی</sub>
-</td>
-</tr>
-</table>
-
-<a href="https://t.me/NovaPlayerApp"><img src="https://img.shields.io/badge/Telegram-@NovaPlayerApp-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=09090f" alt="Telegram"></a>
-<a href="https://www.youtube.com/@Sir_Mr_yellow138"><img src="https://img.shields.io/badge/YouTube-Sir__Mr__yellow138-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=09090f" alt="YouTube"></a>
-<a href="https://www.instagram.com/novaplayerapp"><img src="https://img.shields.io/badge/Instagram-kasrakevin9-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=09090f" alt="Instagram"></a>
-
-<br><br>
-
-<sub>Made with 💚 in Iran &nbsp;·&nbsp; Open Source &nbsp;·&nbsp; Offline First</sub>
+If you enjoy using NOVA Player, consider sharing it with someone who might find it useful.
 
 </div>
